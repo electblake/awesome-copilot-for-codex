@@ -1,0 +1,74 @@
+name: Generate Codex Assets
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-codex-assets
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.repository == 'electblake/awesome-copilot-for-codex'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Sync main from upstream
+        run: |
+          set -euo pipefail
+          git remote add upstream https://github.com/github/awesome-copilot.git
+          git fetch upstream main
+          git fetch origin main for-codex --tags
+          git checkout main
+          git reset --hard upstream/main
+          git push origin main --force
+
+      - name: Overlay .codex from for-codex
+        run: |
+          set -euo pipefail
+          git fetch origin for-codex
+          git switch -C tmp-codex-build origin/main
+          git checkout origin/for-codex -- .codex
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate Codex assets
+        run: node .codex/generate-all.mjs
+
+      - name: Commit and move codex tag
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          source_sha="$(git rev-parse origin/main)"
+          short_sha="$(git rev-parse --short=12 origin/main)"
+          moving_tag="codex"
+
+          git add .codex .agents/plugins/marketplace.json plugins skills
+          git commit --allow-empty -m "chore: generate codex assets for main@${short_sha}"
+
+          if git ls-remote --exit-code --tags origin "refs/tags/${moving_tag}" >/dev/null 2>&1; then
+            git push origin ":refs/tags/${moving_tag}"
+          fi
+
+          git tag -fa "${moving_tag}" -m "Codex assets for main ${source_sha}"
+          git push origin "refs/tags/${moving_tag}" --force
