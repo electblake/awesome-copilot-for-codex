@@ -7,15 +7,14 @@ import { fileURLToPath } from "url";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_FOLDER = path.join(__dirname, "..", "..");
-
 const PLUGINS_DIR = path.join(ROOT_FOLDER, "plugins");
 const MARKETPLACE_FILE = path.join(ROOT_FOLDER, ".agents", "plugins", "marketplace.json");
 
 function readPluginMetadata(pluginDir) {
-  const pluginJsonPath = path.join(pluginDir, ".github", "plugin", "plugin.json");
+  const pluginJsonPath = path.join(pluginDir, ".codex-plugin", "plugin.json");
 
   if (!fs.existsSync(pluginJsonPath)) {
-    console.warn(`Warning: No plugin.json found for ${path.basename(pluginDir)}`);
+    console.warn(`Warning: No Codex plugin.json found for ${path.basename(pluginDir)}`);
     return null;
   }
 
@@ -47,12 +46,11 @@ function toMarketplaceEntry(dirName, metadata) {
   };
 }
 
-function generateMarketplace() {
+function generateCodexMarketplace() {
   console.log("Generating Codex marketplace.json...");
 
   if (!fs.existsSync(PLUGINS_DIR)) {
-    console.error(`Error: Plugins directory not found at ${PLUGINS_DIR}`);
-    process.exit(1);
+    throw new Error(`Plugins directory not found at ${PLUGINS_DIR}`);
   }
 
   const pluginDirs = fs.readdirSync(PLUGINS_DIR, { withFileTypes: true })
@@ -94,7 +92,12 @@ function generateMarketplace() {
 
   console.log(`\n✓ Successfully generated Codex marketplace.json with ${plugins.length} local plugins`);
   console.log(`  Location: ${MARKETPLACE_FILE}`);
-  console.log("  Note: This baseline marketplace only lists repo-local plugins and does not yet materialize .codex-plugin manifests.");
 }
 
-generateMarketplace();
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  generateCodexMarketplace();
+}
+
+export {
+  generateCodexMarketplace,
+};
