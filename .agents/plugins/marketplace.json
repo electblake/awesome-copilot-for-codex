@@ -1,0 +1,824 @@
+{
+  "name": "awesome-copilot-for-codex",
+  "interface": {
+    "displayName": "Awesome Copilot for Codex"
+  },
+  "plugins": [
+    {
+      "name": "acreadiness-cockpit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/acreadiness-cockpit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ai-team-orchestration",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ai-team-orchestration"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "arize-ax",
+      "source": {
+        "source": "local",
+        "path": "./plugins/arize-ax"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "automate-this",
+      "source": {
+        "source": "local",
+        "path": "./plugins/automate-this"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "awesome-copilot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/awesome-copilot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "azure-cloud-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/azure-cloud-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "cast-imaging",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cast-imaging"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "clojure-interactive-programming",
+      "source": {
+        "source": "local",
+        "path": "./plugins/clojure-interactive-programming"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "cms-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cms-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "context-engineering",
+      "source": {
+        "source": "local",
+        "path": "./plugins/context-engineering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "context-matic",
+      "source": {
+        "source": "local",
+        "path": "./plugins/context-matic"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "copilot-sdk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/copilot-sdk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "csharp-dotnet-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/csharp-dotnet-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "csharp-mcp-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/csharp-mcp-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "database-data-management",
+      "source": {
+        "source": "local",
+        "path": "./plugins/database-data-management"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "dataverse-sdk-for-python",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dataverse-sdk-for-python"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "devops-oncall",
+      "source": {
+        "source": "local",
+        "path": "./plugins/devops-oncall"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "doublecheck",
+      "source": {
+        "source": "local",
+        "path": "./plugins/doublecheck"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "edge-ai-tasks",
+      "source": {
+        "source": "local",
+        "path": "./plugins/edge-ai-tasks"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ember",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ember"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "eyeball",
+      "source": {
+        "source": "local",
+        "path": "./plugins/eyeball"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "fastah-ip-geo-tools",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fastah-ip-geo-tools"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "flowstudio-power-automate",
+      "source": {
+        "source": "local",
+        "path": "./plugins/flowstudio-power-automate"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "frontend-web-dev",
+      "source": {
+        "source": "local",
+        "path": "./plugins/frontend-web-dev"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "gem-team",
+      "source": {
+        "source": "local",
+        "path": "./plugins/gem-team"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "go-mcp-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/go-mcp-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "java-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/java-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "java-mcp-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/java-mcp-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kotlin-mcp-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kotlin-mcp-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "mcp-m365-copilot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mcp-m365-copilot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "modernize-java",
+      "source": {
+        "source": "local",
+        "path": "./plugins/modernize-java"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "napkin",
+      "source": {
+        "source": "local",
+        "path": "./plugins/napkin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "noob-mode",
+      "source": {
+        "source": "local",
+        "path": "./plugins/noob-mode"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "openapi-to-application-csharp-dotnet",
+      "source": {
+        "source": "local",
+        "path": "./plugins/openapi-to-application-csharp-dotnet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "openapi-to-application-go",
+      "source": {
+        "source": "local",
+        "path": "./plugins/openapi-to-application-go"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "openapi-to-application-java-spring-boot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/openapi-to-application-java-spring-boot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "openapi-to-application-nodejs-nestjs",
+      "source": {
+        "source": "local",
+        "path": "./plugins/openapi-to-application-nodejs-nestjs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "openapi-to-application-python-fastapi",
+      "source": {
+        "source": "local",
+        "path": "./plugins/openapi-to-application-python-fastapi"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "oracle-to-postgres-migration-expert",
+      "source": {
+        "source": "local",
+        "path": "./plugins/oracle-to-postgres-migration-expert"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ospo-sponsorship",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ospo-sponsorship"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "partners",
+      "source": {
+        "source": "local",
+        "path": "./plugins/partners"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "pcf-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pcf-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "phoenix",
+      "source": {
+        "source": "local",
+        "path": "./plugins/phoenix"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "php-mcp-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/php-mcp-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "polyglot-test-agent",
+      "source": {
+        "source": "local",
+        "path": "./plugins/polyglot-test-agent"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "power-apps-code-apps",
+      "source": {
+        "source": "local",
+        "path": "./plugins/power-apps-code-apps"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "power-bi-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/power-bi-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "power-platform-architect",
+      "source": {
+        "source": "local",
+        "path": "./plugins/power-platform-architect"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "power-platform-mcp-connector-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/power-platform-mcp-connector-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "project-documenter",
+      "source": {
+        "source": "local",
+        "path": "./plugins/project-documenter"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "project-planning",
+      "source": {
+        "source": "local",
+        "path": "./plugins/project-planning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "python-mcp-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/python-mcp-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "react18-upgrade",
+      "source": {
+        "source": "local",
+        "path": "./plugins/react18-upgrade"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "react19-upgrade",
+      "source": {
+        "source": "local",
+        "path": "./plugins/react19-upgrade"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "roundup",
+      "source": {
+        "source": "local",
+        "path": "./plugins/roundup"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ruby-mcp-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ruby-mcp-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "rug-agentic-workflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/rug-agentic-workflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "rust-mcp-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/rust-mcp-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "salesforce-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/salesforce-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "security-best-practices",
+      "source": {
+        "source": "local",
+        "path": "./plugins/security-best-practices"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "software-engineering-team",
+      "source": {
+        "source": "local",
+        "path": "./plugins/software-engineering-team"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "structured-autonomy",
+      "source": {
+        "source": "local",
+        "path": "./plugins/structured-autonomy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "swift-mcp-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/swift-mcp-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "technical-spike",
+      "source": {
+        "source": "local",
+        "path": "./plugins/technical-spike"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "testing-automation",
+      "source": {
+        "source": "local",
+        "path": "./plugins/testing-automation"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "typescript-mcp-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/typescript-mcp-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "typespec-m365-copilot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/typespec-m365-copilot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "winui3-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/winui3-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
